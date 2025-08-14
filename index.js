@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
     res.send('Hello World!');
 }) 
 
-app.get('api/info', (req, res) => {
+app.get('/api/info', (req, res) => {
     res.json({ message: 'API is working' });
 })
 
